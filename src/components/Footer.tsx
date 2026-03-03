@@ -40,7 +40,7 @@ const Footer = () => {
                 <Mail className="h-4 w-4" /> info@fusionloop.com
               </a>
               <a href="tel:+15551234567" className="flex items-center gap-2 hover:text-secondary transition-colors">
-                <Phone className="h-4 w-4" /> +1 (555) 123-4567
+                <Phone className="h-4 w-4" /> +234 (904) 233-5945
               </a>
               <a href="https://www.fusionloop.com" className="flex items-center gap-2 hover:text-secondary transition-colors">
                 <Globe className="h-4 w-4" /> www.fusionloop.com
